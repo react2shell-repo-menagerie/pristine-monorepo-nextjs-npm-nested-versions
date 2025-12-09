@@ -1,0 +1,20 @@
+{
+  "name": "monorepo-nextjs-npm-nested-versions",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=workspace-a",
+    "build": "npm run build --workspace=workspace-a",
+    "start": "npm run start --workspace=workspace-a",
+    "test": "npx fix-react2shell-next --dry-run --json",
+    "fix": "npx fix-react2shell-next --json"
+  },
+  "dependencies": {
+    "next": "15.5.7",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  }
+}
